@@ -1,4 +1,4 @@
-superheroes
+Super-Heroes
 Trabalho de Banco de Dados - Super-Heróis
 Repositório criado para o trabalho de Banco de Dados (Faculdade Uninassau - Prof. Sérgio).
 
